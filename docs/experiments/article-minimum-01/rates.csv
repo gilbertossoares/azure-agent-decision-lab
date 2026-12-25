@@ -1,0 +1,4 @@
+deployment,sku,usd_per_million_input,usd_per_million_output,source_date,date_basis,source
+Decision-1.1,Microsoft-Decision-1.1 Global Standard,0.042,0,2026-11-18,announcement,https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-microsoft-decision-1-1-build-faster-more-efficient-ai-applications-w/4573877
+gpt-4o-mini,GPT-4o-mini-0718 Global Standard,0.15,0.60,2026-12-23,accessed (East US),https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/
+gpt-4.1,GPT-4.1-2025-04-14 Global Standard,2,8,2026-12-23,accessed (East US),https://azure.microsoft.com/en-us/pricing/details/cognitive-services/openai-service/

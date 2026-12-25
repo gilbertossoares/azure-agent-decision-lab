@@ -1,0 +1,141 @@
+{
+  "experiment": "c",
+  "profile": "minimum",
+  "repeats": 1,
+  "started_utc": "2026-12-23T13:11:13.479309+00:00",
+  "suite_sha256": "6b593376b448493a9e5dbd37600689db25db2102711a64a9211d4310b3e68de3",
+  "planning_estimates": {
+    "decision": {
+      "calls": 9,
+      "input_proxy": 2133,
+      "output_allowance": 432
+    },
+    "economy": {
+      "calls": 17,
+      "input_proxy": 6584,
+      "output_allowance": 816
+    }
+  },
+  "workers": 2,
+  "retries": 0,
+  "max_requests": 180,
+  "max_tokens": 300000,
+  "threshold": 0.75,
+  "status": "complete",
+  "providers": {
+    "decision": {
+      "deployment": "Decision-1.1",
+      "pricing": null,
+      "version": "1.1",
+      "expected_model": "microsoft-decision-1.1",
+      "reported_model": "microsoft-decision-1.1"
+    },
+    "economy": {
+      "deployment": "gpt-4o-mini",
+      "pricing": null,
+      "version": null,
+      "expected_model": null,
+      "reported_model": "gpt-4o-mini-2024-07-18"
+    }
+  },
+  "validation": [
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "route": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "freight",
+          "probabilities": {
+            "cannot_determine": 0.09562916254777162,
+            "catalog": 0.010982517550293865,
+            "freight": 0.8921872097890707,
+            "returns": 0.001201110112863816
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "context": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "ready",
+          "probabilities": {
+            "cannot_determine": 0.003002419776117618,
+            "missing": 0.001464586044177666,
+            "ready": 0.9955329941797048
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "risk": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "inspect",
+          "probabilities": {
+            "cannot_determine": 0.004232958454376549,
+            "change": 0.001970337850133464,
+            "inspect": 0.9937967036954899
+          },
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 2282.7435000072,
+      "input_tokens": 197,
+      "output_tokens": 3,
+      "cost_usd": null,
+      "request_sha256": "e36dc3e3dfbd7c63b21559865fcc2dcaa362a16a8ed0bfb8d6b6b38d666110de",
+      "width": 3
+    },
+    {
+      "provider": "economy",
+      "deployment": "gpt-4o-mini",
+      "model": "gpt-4o-mini-2024-07-18",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "route": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "freight",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "context": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "ready",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "risk": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "inspect",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 2524.9948749988107,
+      "input_tokens": 324,
+      "output_tokens": 14,
+      "cost_usd": null,
+      "request_sha256": "e36dc3e3dfbd7c63b21559865fcc2dcaa362a16a8ed0bfb8d6b6b38d666110de",
+      "width": 3
+    }
+  ],
+  "events_sha256": "6dde2930b7f757a344cce08673ff37a774a5e11f91f27571150c471b1e2d9e0b",
+  "groups": 16,
+  "http_calls_including_validation": 20,
+  "known_tokens_including_validation": 5299,
+  "incomplete_usage_calls": 0
+}

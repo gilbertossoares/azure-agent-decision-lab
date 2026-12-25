@@ -1,0 +1,29 @@
+{
+  "status": "candidate_blind_review_queue",
+  "candidate_sha256": "d032e10607370787f496e7801ca931f594db1f7e74b23532ab4a599e0a520506",
+  "preview_sha256": "b3a0c556d543f4ef6751b82b6b855b6454daf58174deeb7626c7c290e44ddbdd",
+  "seed": 317,
+  "method": "anchor four review conditions, then diversify language, family, class and difficulty",
+  "case_ids": [
+    "adaptive_rag-014-pt-BR",
+    "adaptive_rag-065-en-US",
+    "adaptive_rag-040-pt-BR",
+    "adaptive_rag-072-en-US",
+    "adaptive_rag-054-pt-BR",
+    "agent_routing-046-pt-BR",
+    "agent_routing-012-en-US",
+    "agent_routing-056-pt-BR",
+    "agent_routing-041-en-US",
+    "agent_routing-064-en-US",
+    "incident_priority-061-pt-BR",
+    "incident_priority-044-en-US",
+    "incident_priority-027-pt-BR",
+    "incident_priority-073-en-US",
+    "incident_priority-031-en-US",
+    "tool_gate-027-pt-BR",
+    "tool_gate-049-en-US",
+    "tool_gate-036-en-US",
+    "tool_gate-062-en-US",
+    "tool_gate-074-pt-BR"
+  ]
+}

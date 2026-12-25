@@ -1,0 +1,24 @@
+{
+  "status": "candidate_planning_only",
+  "dataset_version": "0.2.0",
+  "human_reviews_created": 0,
+  "source_sha256": {
+    "candidates/phase3-v0.1.0.jsonl": "1dbd743824ce31ad5c6fae8782714673289abed6789017bbeff32def0e2e4c65",
+    "partitions/candidate-preview.json": "70f046b0fb7e583f1e72fb410520775db41d6268fc1b8537af12ffbcf051db99",
+    "audits/phase3b.json": "926443d7b5427e77b64535dcbde9c7cb9ab583d41d687d0f3423edcf8ac95d59",
+    "candidates/phase3-v0.2.0.jsonl": "d032e10607370787f496e7801ca931f594db1f7e74b23532ab4a599e0a520506",
+    "partitions/candidate-preview-v0.2.0.json": "15d11cafc87e8a0e07129e54e23af79e4502b6937b653a3ab8537cf22e2d7f96",
+    "audits/phase3b-v0.2.0.json": "069db477d9b6c0a539cac4cafe1cce44f9b337d174f0d133d00e7408b8fb9543",
+    "partitions/review-subset-v0.2.0.json": "745ce0d91b674a2b7dd31f9cc1ee0cf1de3d0710341c184d7c9ec63a375d41be",
+    "audits/historical-similarity-v0.2.0.json": "dcb37f576d2657124c2ab36a372481e55ad8b84e94b4b2749f0a84f36a432705",
+    "manifests/phase3b-corrective-v0.2.0.json": "09d92219efa43cfaae8091ad6b0257e426d30bb6893015b9244b831810d17b67"
+  },
+  "files_sha256": {
+    "partitions/readiness-preview-v0.2.0.json": "b3a0c556d543f4ef6751b82b6b855b6454daf58174deeb7626c7c290e44ddbdd",
+    "partitions/readiness-subset-v0.2.0.json": "efc44261964bcf4d6f7d37db1111e2bbc45b242ffebdc80e081ebdab1a87962d",
+    "partitions/readiness-review-queue-v0.2.0.json": "6083cec55d3ce660f00574a0194a357aaa86465af76a050909ab2e569542b5d3",
+    "audits/readiness-similarity-v0.2.0.json": "01efe5e1d4fb006e8d7c78109ceb7f3c538b8893f6fae8ad068bc4662d71b2f6",
+    "audits/readiness-comparison-v0.2.0.json": "18f78e5ca6d7374edb93ea43efb12af5c730c62d4ca258dfaae110498471ad93",
+    "audits/readiness-studio-v0.2.0.json": "b3f0e28a53c9f3780a4627524851f529d0b4117d4005c336069bd5465f5f29e1"
+  }
+}

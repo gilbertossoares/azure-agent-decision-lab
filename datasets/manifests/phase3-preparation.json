@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "dataset_version": "0.1.0",
+  "protocol_version": "1.0.0",
+  "status": "candidate_only",
+  "case_count": 600,
+  "semantic_family_count": 80,
+  "reviewed_cases": 0,
+  "adjudicated_cases": 0,
+  "benchmark_executed": false,
+  "sha256": {
+    "datasets/candidates/phase3-v0.1.0.jsonl": "1dbd743824ce31ad5c6fae8782714673289abed6789017bbeff32def0e2e4c65",
+    "datasets/partitions/candidate-preview.json": "70f046b0fb7e583f1e72fb410520775db41d6268fc1b8537af12ffbcf051db99",
+    "datasets/guidelines/annotation.md": "b3d398c71ea08b586b34a1f8ca5f38f26ef41dec2972525536ea8f0afe03365f",
+    "docs/evaluation-protocol.md": "42bf6a52ca0a8d97093daba3b543a6a775b1da4b3c3ee6a5e81376f5192bf846",
+    "datasets/schemas/annotation.schema.json": "e2cf18212e81864313219c0c43dee403ce3fda31baee5dc393a821a53e8498d4",
+    "datasets/schemas/case.schema.json": "d2b80dbfc9ac5946338e1663b06a880577a81f5410291532bcd4989b4b4ffcab",
+    "datasets/schemas/prediction.schema.json": "bff79a369e5bcb6c9efbc91d94f467ddd735b801fccd4e2923be4b32148e7f02",
+    "datasets/schemas/review-event.schema.json": "89ca9661c031bda72720b004a56a36e023a057ade8876c9172037406f9b5de51",
+    "experiments/phase3/candidates.py": "ff80f92e56ec650a5b49b6e7376d6b7067dd3cc8ea61f94271b8fcf6d01ac38f",
+    "experiments/phase3/dataset.py": "796c110d9da368b59a50c77adcfbdf0cc807a4fffa16f271a45dcf18ab782e16",
+    "experiments/phase3/metrics.py": "9d3a137b2ee59d38a53b9823ea41a36fc18efa243ae18e28614b6a0200535649",
+    "experiments/phase3/plan.py": "1c9ff020d2d94021ba390acaaa1012e3b8cc7f088c3e545a239a429d542264db",
+    "experiments/phase3/schema.py": "e28c77a642ab25f5151be0575bafe373029a9e06cb8ce3f4773f318632dc4be1",
+    "datasets/scripts/manage.py": "6b3358d6b6f944608aaa262d6efabb8550b15484e728944506893fa771116203",
+    "experiments/phase3/protocol-v1.json": "c4ddec3db09065d46e71bcf0091fc52901fd6c75ef352d6308eda334f66c4ba2"
+  }
+}

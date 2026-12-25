@@ -1,0 +1,14 @@
+scenario,mode,matches,cases
+adaptive_rag,capacity,10,10
+agent_routing,capacity,10,10
+incident_priority,capacity,10,10
+tool_gate,capacity,10,10
+adaptive_rag,decision,9,10
+agent_routing,decision,10,10
+incident_priority,decision,10,10
+tool_gate,decision,10,10
+adaptive_rag,economy,8,10
+agent_routing,economy,10,10
+incident_priority,economy,10,10
+tool_gate,economy,10,10
+incident_priority,native_score,10,10

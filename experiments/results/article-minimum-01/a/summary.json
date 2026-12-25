@@ -1,0 +1,344 @@
+{
+  "metrics": {
+    "capacity": {
+      "groups": 40,
+      "decisions": 40,
+      "correct": 40,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 40,
+      "calls_by_provider": {
+        "capacity": 40
+      },
+      "input_tokens": 7515,
+      "output_tokens": 222,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 40,
+      "p50_ms": 801.1865625012433,
+      "p95_ms": 1333.976402087864
+    },
+    "capacity / adaptive_rag": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "capacity": 10
+      },
+      "input_tokens": 1996,
+      "output_tokens": 56,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 782.8581875000964,
+      "p95_ms": 1138.0964335476162
+    },
+    "capacity / agent_routing": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "capacity": 10
+      },
+      "input_tokens": 1821,
+      "output_tokens": 55,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 1007.4663334962679,
+      "p95_ms": 1593.948947556054
+    },
+    "capacity / incident_priority": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "capacity": 10
+      },
+      "input_tokens": 1966,
+      "output_tokens": 57,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 610.4330204980215,
+      "p95_ms": 980.5430853579307
+    },
+    "capacity / tool_gate": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "capacity": 10
+      },
+      "input_tokens": 1732,
+      "output_tokens": 54,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 871.6406250023283,
+      "p95_ms": 1442.1566730910852
+    },
+    "decision": {
+      "groups": 40,
+      "decisions": 40,
+      "correct": 39,
+      "accuracy": 0.975,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 40,
+      "calls_by_provider": {
+        "decision": 40
+      },
+      "input_tokens": 3348,
+      "output_tokens": 40,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 40,
+      "p50_ms": 243.73039550118847,
+      "p95_ms": 258.7644794977677
+    },
+    "decision / adaptive_rag": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 950,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 244.18787499598693,
+      "p95_ms": 253.25744795118226
+    },
+    "decision / agent_routing": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 760,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 242.02114599756896,
+      "p95_ms": 260.17157935202704
+    },
+    "decision / incident_priority": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 916,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 239.71312449430116,
+      "p95_ms": 255.77267324915738
+    },
+    "decision / tool_gate": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 722,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 248.69791649689432,
+      "p95_ms": 305.24308329986513
+    },
+    "economy": {
+      "groups": 40,
+      "decisions": 40,
+      "correct": 38,
+      "accuracy": 0.95,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 40,
+      "calls_by_provider": {
+        "economy": 40
+      },
+      "input_tokens": 7515,
+      "output_tokens": 224,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 40,
+      "p50_ms": 665.1213129953248,
+      "p95_ms": 1019.0231333537666
+    },
+    "economy / adaptive_rag": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 8,
+      "accuracy": 0.8,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "economy": 10
+      },
+      "input_tokens": 1996,
+      "output_tokens": 58,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 650.0424584955908,
+      "p95_ms": 969.8131499979354
+    },
+    "economy / agent_routing": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "economy": 10
+      },
+      "input_tokens": 1821,
+      "output_tokens": 55,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 626.1385414982215,
+      "p95_ms": 985.6588643990108
+    },
+    "economy / incident_priority": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "economy": 10
+      },
+      "input_tokens": 1966,
+      "output_tokens": 57,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 752.06702050491,
+      "p95_ms": 1230.7122607533527
+    },
+    "economy / tool_gate": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "economy": 10
+      },
+      "input_tokens": 1732,
+      "output_tokens": 54,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 638.4433545026695,
+      "p95_ms": 906.048845654004
+    },
+    "native_score": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 806,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 241.78254150319844,
+      "p95_ms": 253.40177934922394
+    },
+    "native_score / incident_priority": {
+      "groups": 10,
+      "decisions": 10,
+      "correct": 10,
+      "accuracy": 1.0,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 10
+      },
+      "input_tokens": 806,
+      "output_tokens": 10,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 10,
+      "p50_ms": 241.78254150319844,
+      "p95_ms": 253.40177934922394
+    }
+  }
+}

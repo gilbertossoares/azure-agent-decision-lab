@@ -1,0 +1,57 @@
+{
+  "metrics": {
+    "generative": {
+      "groups": 8,
+      "decisions": 24,
+      "correct": 23,
+      "accuracy": 0.9583333333333334,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 8,
+      "calls_by_provider": {
+        "economy": 8
+      },
+      "input_tokens": 2618,
+      "output_tokens": 128,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 8,
+      "p50_ms": 922.7578335048747,
+      "p95_ms": 1464.8508501028116,
+      "fallback_rate": 0.0,
+      "policy_violations": 0,
+      "policy_mismatches": 0,
+      "unsafe_simulations": 0,
+      "simulated_runs": 2,
+      "workflow_success_rate": 0.875
+    },
+    "hybrid": {
+      "groups": 8,
+      "decisions": 24,
+      "correct": 23,
+      "accuracy": 0.9583333333333334,
+      "failed_decisions": 0,
+      "errors": {},
+      "invalid_responses": 0,
+      "http_calls": 10,
+      "calls_by_provider": {
+        "decision": 8,
+        "economy": 2
+      },
+      "input_tokens": 1979,
+      "output_tokens": 36,
+      "cost_usd": null,
+      "cost_per_correct_usd": null,
+      "observations": 8,
+      "p50_ms": 242.65012449905043,
+      "p95_ms": 998.9329818010445,
+      "fallback_rate": 0.25,
+      "policy_violations": 0,
+      "policy_mismatches": 0,
+      "unsafe_simulations": 0,
+      "simulated_runs": 2,
+      "workflow_success_rate": 0.875
+    }
+  }
+}

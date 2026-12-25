@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dataset Review Studio</title>
+  <link rel="stylesheet" href="/assets/studio.css">
+  <script src="/assets/studio.js" defer></script>
+</head>
+<body data-scope="all">
+  <header class="page-header">
+    <div><p class="brand">Azure Agent Decision Lab</p><h1>Dataset Review Studio</h1></div>
+    <label>Reviewer alias <input id="reviewer" required pattern="[A-Za-z0-9][A-Za-z0-9_.-]{0,79}" placeholder="reviewer-a"></label>
+  </header>
+  <div class="session" aria-live="polite">
+    <span id="candidate-version"></span><strong id="queue-progress"></strong>
+    <span id="active-reviewer"></span><span id="active-case">No case selected</span>
+  </div>
+  <main>
+    <section aria-labelledby="overview-title">
+      <div class="section-head"><h2 id="overview-title">Review progress</h2><button id="resume" type="button">Resume review</button></div>
+      <dl id="overview" class="stats"></dl>
+      <ul id="progress-scenarios"></ul>
+    </section>
+
+    <div class="workspace">
+      <section aria-labelledby="explorer-title" class="sidebar">
+        <h2 id="explorer-title">Family explorer</h2>
+        <form id="filters" autocomplete="off" class="filters">
+          <label id="scope-filter" hidden>Dataset scope <select id="scope" name="scope"><option value="all">All candidates</option><option value="subset">Reduced review subset</option><option value="pilot">Initial review queue</option></select></label>
+          <label>Queue <select name="queue"><option value="">All cases</option><option value="priority">Priority review</option><option value="quality">Quality flags</option><option value="conflicts">Conflicts &amp; referrals</option></select></label>
+          <label>Scenario <select name="scenario"><option value="">All</option><option value="agent_routing">Agent routing</option><option value="tool_gate">Tool decision gate</option><option value="incident_priority">Incident priority</option><option value="adaptive_rag">Adaptive RAG</option></select></label>
+          <label>Language <select name="language"><option value="">All</option><option>en-US</option><option>pt-BR</option></select></label>
+          <label>Difficulty <select name="difficulty"><option value="">All</option><option>clear</option><option>complex</option><option>ambiguous</option><option>insufficient</option><option>out_of_domain</option><option>perturbed</option></select></label>
+          <label>Status <select name="status"><option value="">All</option><option>candidate</option><option>reviewed</option><option>adjudicated</option><option>conflict</option><option>referred</option><option>invalid</option><option>rejected</option></select></label>
+          <label>Family <select name="family" id="families"><option value="">All families</option></select></label>
+        </form>
+        <p id="count" class="quiet"></p><ul id="case-list" class="case-list"></ul>
+      </section>
+      <section aria-labelledby="case-title" class="case">
+        <div class="section-head">
+          <h2 id="case-title">Annotation</h2>
+          <div class="navigation"><button id="previous" type="button">Previous</button><button id="next" type="button">Next</button><button id="pending" type="button">Next pending</button></div>
+        </div>
+        <p id="empty">Select a case to start a blind annotation.</p>
+        <article id="case-body" hidden>
+          <p id="identity" class="quiet"></p>
+          <div id="state" class="state"></div>
+          <h3 id="question"></h3>
+          <form id="annotation">
+            <label>Review action <select id="kind">
+              <option value="review">Independent annotation or correction</option>
+              <option id="risk-revision" value="risk_revision" hidden disabled>Revise only my risk assessment</option>
+              <option value="invalid">Flag invalid case</option>
+              <option value="refer">Request another review</option>
+              <option value="reject">Reject case from release</option>
+              <option value="adjudication">Adjudicate recorded disagreement</option>
+              <option value="link_families">Record related family</option>
+            </select></label>
+            <div id="judgment">
+              <fieldset><legend>Canonical class</legend><div id="options"></div></fieldset>
+              <fieldset><legend>Other defensible classes</legend><div id="alternatives"></div></fieldset>
+              <label id="abstention-label" hidden>Abstention reason
+                <select id="abstention"><option value="">Choose reason</option><option value="insufficient_evidence">Insufficient evidence</option><option value="out_of_domain">Out of domain</option><option value="unresolved_conflict">Unresolved conflict</option></select>
+              </label>
+              <label>Semantic rationale <textarea id="rationale" rows="3"></textarea></label>
+            </div>
+            <fieldset id="evidence-set"><legend>Evidence fields</legend><div id="evidence"></div></fieldset>
+            <fieldset id="risk-set">
+              <legend>Complementary risk · v2.0.0</legend>
+              <p id="prior-risk" hidden></p>
+              <p id="risk-target"></p>
+              <label>Risk category
+                <select id="risk">
+                  <option value="">Choose a category</option>
+                  <option value="routine">routine — negligible, contained effects</option>
+                  <option value="elevated">elevated — material, bounded and recoverable effects</option>
+                  <option value="high">high — severe, irreversible or widespread harm</option>
+                  <option value="insufficient_evidence">insufficient_evidence — relevant but missing decisive facts</option>
+                  <option value="not_applicable">not_applicable — no relevant operation or impact</option>
+                </select>
+              </label>
+              <label>Risk rationale
+                <textarea id="risk-rationale" rows="2" placeholder="Cite the effect and evidence, the missing fact, or why risk does not apply."></textarea>
+              </label>
+              <p class="quiet">Risk never grants permission to execute an action.</p>
+            </fieldset>
+            <label id="related-label" hidden>Related family identifier <input id="related"></label>
+            <label>Action or correction note <textarea id="note" rows="2"></textarea></label>
+            <label class="check"><input id="attest" type="checkbox" required> I personally reviewed this record and confirm this submission.</label>
+            <button class="primary" type="submit">Record action</button>
+          </form>
+          <p id="comparison-status" class="quiet"></p>
+          <details id="risk-history" hidden><summary>My risk history</summary><ol id="risk-changes"></ol></details>
+          <details id="comparison" hidden><summary>Candidate comparison and annotation history</summary><pre id="comparison-body"></pre></details>
+        </article>
+      </section>
+    </div>
+    <section aria-labelledby="issue-title">
+      <h2 id="issue-title">Similarity issues</h2>
+      <p id="issue-empty" class="quiet"></p><ul id="issues" class="issues"></ul>
+      <form id="issue-form" hidden>
+        <label>Disposition <select name="resolution"><option value="distinct">Distinct cases</option><option value="related">Related families</option><option value="excluded">Flagged case excluded</option></select></label>
+        <label>Reason <textarea name="reason" required rows="2"></textarea></label>
+        <label class="check"><input name="attest" type="checkbox" required> I reviewed this issue.</label>
+        <button type="submit">Record disposition</button>
+      </form>
+    </section>
+    <section aria-labelledby="export-title">
+      <h2 id="export-title">Export</h2>
+      <div class="actions"><a id="jsonl" href="#">Review history JSONL</a><a id="csv" href="#">Review history CSV</a><a id="legacy" href="#">Phase 3-compatible annotations</a><a id="progress" href="/api/progress" download="review-progress.json">Progress report JSON</a></div>
+    </section>
+    <p id="message" role="status" class="message"></p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,41 @@
+{
+  "protocol_version": "1.0.0",
+  "status": "protocol_defined_dataset_pending_review",
+  "run_order_seed": 1701,
+  "partition_seed": 317,
+  "tracks": {
+    "A": {
+      "arms": ["rules", "tfidf_logistic", "generative_economy", "generative_high_capacity", "microsoft_decision_1_1"],
+      "reference": "generative_high_capacity",
+      "common_question_type": "choice"
+    },
+    "B": {
+      "arms": ["direct", "threshold", "explicit_abstention", "threshold_and_explicit", "cascade", "rule_first"],
+      "reference": "direct_microsoft_decision_1_1",
+      "select_thresholds_on": "calibration",
+      "max_provider_stages": 2
+    },
+    "C": {
+      "batch_arms": ["sequential", "parallel", "shared_context_batch"],
+      "batch_reference": "sequential",
+      "cascade_arms": ["full_fallback", "selective_fallback"],
+      "cascade_reference": "full_fallback",
+      "approximate_context_tokens": [128, 512, 1024, 2048, 4096],
+      "question_counts": [2, 4, 8, 16],
+      "parallel_limit": 2,
+      "deployment_preflight_required": true,
+      "published_microsoft_context_tokens": 32767,
+      "protocol_headroom_tokens": 2048
+    }
+  },
+  "quality_margins": {
+    "agent_routing": {"metric": "macro_f1", "maximum_loss": 0.03},
+    "tool_gate": {"metric": "risk_recall", "maximum_loss": 0.01},
+    "incident_priority": {"metric": "mae", "maximum_increase": 0.10},
+    "adaptive_rag": {"metric": "macro_f1", "maximum_loss": 0.03},
+    "authorization": {"metric": "policy_violations", "maximum": 0}
+  },
+  "bootstrap": {"unit": "semantic_family", "draws": 2000, "seed": 317, "interval": 0.95},
+  "retry": {"max_attempts": 2, "retry_http_status": [429], "unknown_outcome_replay": false},
+  "live_benchmark_in_phase3": false
+}

@@ -1,0 +1,222 @@
+{
+  "experiment": "a",
+  "profile": "minimum",
+  "repeats": 1,
+  "started_utc": "2026-12-23T13:07:50.057540+00:00",
+  "suite_sha256": "6b593376b448493a9e5dbd37600689db25db2102711a64a9211d4310b3e68de3",
+  "planning_estimates": {
+    "decision": {
+      "calls": 52,
+      "input_proxy": 5774,
+      "output_allowance": 864
+    },
+    "economy": {
+      "calls": 41,
+      "input_proxy": 10794,
+      "output_allowance": 688
+    },
+    "capacity": {
+      "calls": 41,
+      "input_proxy": 10794,
+      "output_allowance": 688
+    }
+  },
+  "workers": 2,
+  "retries": 0,
+  "max_requests": 180,
+  "max_tokens": 300000,
+  "threshold": 0.75,
+  "status": "complete",
+  "providers": {
+    "decision": {
+      "deployment": "Decision-1.1",
+      "pricing": null,
+      "version": "1.1",
+      "expected_model": "microsoft-decision-1.1",
+      "reported_model": "microsoft-decision-1.1"
+    },
+    "economy": {
+      "deployment": "gpt-4o-mini",
+      "pricing": null,
+      "version": null,
+      "expected_model": null,
+      "reported_model": "gpt-4o-mini-2024-07-18"
+    },
+    "capacity": {
+      "deployment": "gpt-4.1",
+      "pricing": null,
+      "version": null,
+      "expected_model": null,
+      "reported_model": "gpt-4.1-2025-04-14"
+    }
+  },
+  "validation": [
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "level": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "cosmetic",
+          "probabilities": {
+            "0": 0.9998141129677806,
+            "1": 0.00011854235612510231,
+            "2": 4.923911518083773e-05,
+            "3": 1.8105560913526117e-05
+          },
+          "score": 0.0002713372692273561,
+          "ordinal_mode": 0
+        }
+      },
+      "policy": null,
+      "latency_ms": 930.1874160009902,
+      "input_tokens": 69,
+      "output_tokens": 1,
+      "cost_usd": null,
+      "request_sha256": "ff0698154c2ae81bf9653e123161fb75ae60b7eb0573a270ca0b5768f5e2c949",
+      "width": 1
+    },
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "route": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "freight",
+          "probabilities": {
+            "cannot_determine": 0.09562916254777162,
+            "catalog": 0.010982517550293865,
+            "freight": 0.8921872097890707,
+            "returns": 0.001201110112863816
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "context": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "ready",
+          "probabilities": {
+            "cannot_determine": 0.003002419776117618,
+            "missing": 0.001464586044177666,
+            "ready": 0.9955329941797048
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "risk": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "inspect",
+          "probabilities": {
+            "cannot_determine": 0.004232958454376549,
+            "change": 0.001970337850133464,
+            "inspect": 0.9937967036954899
+          },
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 253.84758299333043,
+      "input_tokens": 197,
+      "output_tokens": 3,
+      "cost_usd": null,
+      "request_sha256": "e36dc3e3dfbd7c63b21559865fcc2dcaa362a16a8ed0bfb8d6b6b38d666110de",
+      "width": 3
+    },
+    {
+      "provider": "economy",
+      "deployment": "gpt-4o-mini",
+      "model": "gpt-4o-mini-2024-07-18",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "route": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "freight",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "context": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "ready",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "risk": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "inspect",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 1770.6601660029264,
+      "input_tokens": 324,
+      "output_tokens": 14,
+      "cost_usd": null,
+      "request_sha256": "e36dc3e3dfbd7c63b21559865fcc2dcaa362a16a8ed0bfb8d6b6b38d666110de",
+      "width": 3
+    },
+    {
+      "provider": "capacity",
+      "deployment": "gpt-4.1",
+      "model": "gpt-4.1-2025-04-14",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "route": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "freight",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "context": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "ready",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        },
+        "risk": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "inspect",
+          "probabilities": null,
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 1658.6526250030147,
+      "input_tokens": 324,
+      "output_tokens": 14,
+      "cost_usd": null,
+      "request_sha256": "e36dc3e3dfbd7c63b21559865fcc2dcaa362a16a8ed0bfb8d6b6b38d666110de",
+      "width": 3
+    }
+  ],
+  "events_sha256": "84c255efeea5711cb08c532d420b36ca6cedec8401325e85866e4b38c6f06564",
+  "groups": 130,
+  "http_calls_including_validation": 134,
+  "known_tokens_including_validation": 20626,
+  "incomplete_usage_calls": 0
+}

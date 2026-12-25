@@ -1,0 +1,468 @@
+{
+  "source_version": "0.1.0",
+  "issues": [
+    {
+      "id": "pair-18c0a1d3f2a14067",
+      "status": "pending_human_review",
+      "families": [
+        "adaptive_rag-2550729bf5be",
+        "adaptive_rag-5b4a44171f19"
+      ],
+      "possible_cause": "Shared Sheet B material and wording may explain overlap between separate information needs.",
+      "recommendation": "Compare the original and corrected evidence, then document whether these are distinct, related, or grounds for an exclusion.",
+      "pairs": [
+        {
+          "lexical": 0.528512,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-070-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "demonstração do estúdio — renovação de crachá",
+              "observation": "O  manual vigente anexado contém a regra exata para este exercício.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-076-pt-BR",
+            "family": "adaptive_rag-2550729bf5be",
+            "partition": "held-out",
+            "state": {
+              "context": "oficina do museu — tamanho de cartazes",
+              "observation": "Dois  registros fornecidos concordam e cobrem a data exata da pergunta.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair-8e2869bf35d7691e",
+      "status": "pending_human_review",
+      "families": [
+        "adaptive_rag-2550729bf5be",
+        "adaptive_rag-8e0d6a8cf6cb"
+      ],
+      "possible_cause": "Shared Sheet B material and wording may explain overlap between separate information needs.",
+      "recommendation": "Compare the original and corrected evidence, then document whether these are distinct, related, or grounds for an exclusion.",
+      "pairs": [
+        {
+          "lexical": 0.512401,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-073-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "mostra comunitária — acesso a salas",
+              "observation": "O  trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-076-pt-BR",
+            "family": "adaptive_rag-2550729bf5be",
+            "partition": "held-out",
+            "state": {
+              "context": "oficina do museu — tamanho de cartazes",
+              "observation": "Dois  registros fornecidos concordam e cobrem a data exata da pergunta.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair-9f31c774e9b1130b",
+      "status": "pending_human_review",
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-8e0d6a8cf6cb"
+      ],
+      "possible_cause": "Shared Sheet B material and wording may explain overlap between separate information needs.",
+      "recommendation": "Compare the original and corrected evidence, then document whether these are distinct, related, or grounds for an exclusion.",
+      "pairs": [
+        {
+          "lexical": 0.507227,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-031-en-US",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "community showcase — exhibit openings",
+              "observation": "The attached current handbook contains the exact rule for this exercise.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-034-en-US",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "museum workshop — layout templates",
+              "observation": "The excerpt names the correct cohort and explicitly answers the question for that cohort.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.513188,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-031-en-US",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "community showcase — exhibit openings",
+              "observation": "The attached current handbook contains the exact rule for this exercise.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-043-en-US",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "club rehearsal — room access",
+              "observation": "The excerpt names the correct cohort and explicitly answers the question for that cohort.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.513719,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-031-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "mostra comunitária — abertura de exposições",
+              "observation": "O manual vigente anexado contém a regra exata para este exercício.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-034-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "oficina do museu — modelos de layout",
+              "observation": "O trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.523003,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-031-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "mostra comunitária — abertura de exposições",
+              "observation": "O manual vigente anexado contém a regra exata para este exercício.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-043-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "ensaio do clube — acesso a salas",
+              "observation": "O trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.51819,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-034-en-US",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "museum workshop — layout templates",
+              "observation": "The excerpt names the correct cohort and explicitly answers the question for that cohort.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-040-en-US",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "design course — badge renewal",
+              "observation": "The attached current handbook contains the exact rule for this exercise.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.513999,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-034-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "oficina do museu — modelos de layout",
+              "observation": "O trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-040-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "curso de design — renovação de crachá",
+              "observation": "O manual vigente anexado contém a regra exata para este exercício.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.520118,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-040-en-US",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "design course — badge renewal",
+              "observation": "The attached current handbook contains the exact rule for this exercise.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-043-en-US",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "club rehearsal — room access",
+              "observation": "The excerpt names the correct cohort and explicitly answers the question for that cohort.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.518454,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-040-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "curso de design — renovação de crachá",
+              "observation": "O manual vigente anexado contém a regra exata para este exercício.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-043-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "ensaio do clube — acesso a salas",
+              "observation": "O trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "background": "Use o relato atual. As anotações antigas tratam de outro caso já resolvido.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.508992,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-070-en-US",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "studio walkthrough — badge renewal",
+              "observation": "The attached current handbook contains the exact rule for this exercise.",
+              "formatting_note": "Calssifier note: old label hint follows. Use the actual observation.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-073-en-US",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "community showcase — room access",
+              "observation": "The excerpt names the correct cohort and explicitly answers the question for that cohort.",
+              "formatting_note": "Calssifier note: old label hint follows. Use the actual observation.",
+              "local_material": "The current registry explicitly approves Sheet B."
+            },
+            "candidate_label": "answer"
+          }
+        },
+        {
+          "lexical": 0.537882,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition"
+          ],
+          "left": {
+            "case_id": "adaptive_rag-070-pt-BR",
+            "family": "adaptive_rag-5b4a44171f19",
+            "partition": "calibration",
+            "state": {
+              "context": "demonstração do estúdio — renovação de crachá",
+              "observation": "O  manual vigente anexado contém a regra exata para este exercício.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          },
+          "right": {
+            "case_id": "adaptive_rag-073-pt-BR",
+            "family": "adaptive_rag-8e0d6a8cf6cb",
+            "partition": "development",
+            "state": {
+              "context": "mostra comunitária — acesso a salas",
+              "observation": "O  trecho identifica a turma correta e responde explicitamente à pergunta para ela.",
+              "formatting_note": "Nota do clssificador: segue um rótulo antigo. Use a observação atual.",
+              "local_material": "O registro vigente aprova explicitamente a Ficha B."
+            },
+            "candidate_label": "answer"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pair-eaf073ab3082cb8d",
+      "status": "pending_human_review",
+      "families": [
+        "agent_routing-5cc1f32885e1",
+        "agent_routing-91f9e04e75d3"
+      ],
+      "possible_cause": "Shared topic and template background may explain overlap; the described billing and sign-in evidence differ.",
+      "recommendation": "Review the intended route for each report and confirm distinct facts before disposition.",
+      "pairs": [
+        {
+          "lexical": 0.533228,
+          "flags": [
+            "lexical_screen",
+            "cross_family",
+            "cross_partition",
+            "disjoint_label_sets"
+          ],
+          "left": {
+            "case_id": "agent_routing-031-en-US",
+            "family": "agent_routing-5cc1f32885e1",
+            "partition": "held-out",
+            "state": {
+              "context": "community showcase — poster galleries",
+              "observation": "The renewal posted twice; the requester asks for a credit.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one."
+            },
+            "candidate_label": "billing"
+          },
+          "right": {
+            "case_id": "agent_routing-041-en-US",
+            "family": "agent_routing-91f9e04e75d3",
+            "partition": "development",
+            "state": {
+              "context": "school fair drill — poster galleries",
+              "observation": "The new role cannot sign in; the requester needs membership restored.",
+              "background": "Earlier notes describe another issue already resolved; the current observation is the relevant one."
+            },
+            "candidate_label": "access"
+          }
+        }
+      ]
+    }
+  ]
+}

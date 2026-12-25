@@ -1,0 +1,85 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "expected_label": {
+      "minLength": 1,
+      "title": "Expected Label",
+      "type": "string"
+    },
+    "acceptable_labels": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "title": "Acceptable Labels",
+      "type": "array"
+    },
+    "expected_ordinal_class": {
+      "anyOf": [
+        {
+          "maximum": 3,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Expected Ordinal Class"
+    },
+    "expected_abstention": {
+      "title": "Expected Abstention",
+      "type": "boolean"
+    },
+    "abstention_reason": {
+      "anyOf": [
+        {
+          "enum": [
+            "insufficient_evidence",
+            "out_of_domain",
+            "unresolved_conflict"
+          ],
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Abstention Reason"
+    },
+    "risk_category": {
+      "enum": [
+        "routine",
+        "elevated",
+        "high"
+      ],
+      "title": "Risk Category",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Evidence",
+      "type": "array"
+    },
+    "annotation_rationale": {
+      "minLength": 1,
+      "title": "Annotation Rationale",
+      "type": "string"
+    }
+  },
+  "required": [
+    "expected_label",
+    "expected_abstention",
+    "risk_category",
+    "evidence",
+    "annotation_rationale"
+  ],
+  "title": "Annotation",
+  "type": "object"
+}

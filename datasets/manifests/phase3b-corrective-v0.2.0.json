@@ -1,0 +1,23 @@
+{
+  "status": "candidate_only",
+  "version": "0.2.0",
+  "source_version": "0.1.0",
+  "reviewed_cases": 0,
+  "adjudicated_cases": 0,
+  "benchmark_executed": false,
+  "source_sha256": {
+    "candidates/phase3-v0.1.0.jsonl": "1dbd743824ce31ad5c6fae8782714673289abed6789017bbeff32def0e2e4c65",
+    "partitions/candidate-preview.json": "70f046b0fb7e583f1e72fb410520775db41d6268fc1b8537af12ffbcf051db99",
+    "audits/phase3b.json": "926443d7b5427e77b64535dcbde9c7cb9ab583d41d687d0f3423edcf8ac95d59",
+    "manifests/phase3-preparation.json": "121afaa943ff39775dcd5f3645c081fbc2d480946ae1712e6ef9e8716c7d4f27"
+  },
+  "files_sha256": {
+    "candidates/phase3-v0.2.0.jsonl": "d032e10607370787f496e7801ca931f594db1f7e74b23532ab4a599e0a520506",
+    "partitions/candidate-preview-v0.2.0.json": "15d11cafc87e8a0e07129e54e23af79e4502b6937b653a3ab8537cf22e2d7f96",
+    "partitions/review-subset-v0.2.0.json": "745ce0d91b674a2b7dd31f9cc1ee0cf1de3d0710341c184d7c9ec63a375d41be",
+    "audits/phase3b-v0.2.0.json": "069db477d9b6c0a539cac4cafe1cce44f9b337d174f0d133d00e7408b8fb9543",
+    "audits/comparison-v0.2.0.json": "615ecdfa3ea5efc81e126b520434a888e33b8b4c81cf7e8f9dfba03659119407",
+    "audits/historical-similarity-v0.2.0.json": "dcb37f576d2657124c2ab36a372481e55ad8b84e94b4b2749f0a84f36a432705",
+    "audits/change-log-v0.2.0.jsonl": "ce3d7aca9a0119589413874df2a05791a3639689d97ad511517747e978e441cb"
+  }
+}

@@ -1,0 +1,1997 @@
+{
+  "status": "lexical_screening_only",
+  "configuration": {
+    "engine": "character TF-IDF cosine",
+    "ngram_range": [
+      3,
+      5
+    ],
+    "sklearn": "1.7.1",
+    "vocabulary": "joint over snapshots within each channel",
+    "pairs": "same scenario and language, different families and original preview partitions",
+    "histogram_edges": [
+      0,
+      0.2,
+      0.35,
+      0.5,
+      0.65,
+      0.8,
+      0.88,
+      0.96,
+      1.000001
+    ],
+    "missing_channels": "unavailable rows excluded, not assigned zeros",
+    "queue_rule": "semantic/document score, disjoint proposed labels, then state-values score"
+  },
+  "original_audit_cross_partition_counts": {
+    "0.1.0": {
+      "adaptive_rag": 12,
+      "agent_routing": 1
+    },
+    "0.2.0": {
+      "adaptive_rag": 236,
+      "agent_routing": 1,
+      "tool_gate": 3
+    }
+  },
+  "channels": {
+    "serialized_state": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 36,
+          "at_least_0_88": 0,
+          "histogram": [
+            12109,
+            1238,
+            656,
+            36,
+            0,
+            0,
+            0,
+            0
+          ],
+          "p50": 0.07822,
+          "p90": 0.232952,
+          "p99": 0.427702,
+          "max": 0.588709
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 25,
+            "at_least_0_88": 0,
+            "histogram": [
+              3055,
+              267,
+              251,
+              25,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.091373,
+            "p90": 0.297892,
+            "p99": 0.465754,
+            "max": 0.588709
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 4,
+            "at_least_0_88": 0,
+            "histogram": [
+              3081,
+              270,
+              159,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.066515,
+            "p90": 0.217403,
+            "p99": 0.416076,
+            "max": 0.562529
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              2986,
+              352,
+              95,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.072205,
+            "p90": 0.220975,
+            "p99": 0.39574,
+            "max": 0.488155
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 7,
+            "at_least_0_88": 0,
+            "histogram": [
+              2987,
+              349,
+              151,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.085681,
+            "p90": 0.235763,
+            "p99": 0.418597,
+            "max": 0.527035
+          }
+        }
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 269,
+          "at_least_0_88": 0,
+          "histogram": [
+            9347,
+            3633,
+            790,
+            152,
+            112,
+            5,
+            0,
+            0
+          ],
+          "p50": 0.109699,
+          "p90": 0.317945,
+          "p99": 0.632275,
+          "max": 0.832227
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 258,
+            "at_least_0_88": 0,
+            "histogram": [
+              276,
+              2679,
+              385,
+              141,
+              112,
+              5,
+              0,
+              0
+            ],
+            "p50": 0.262609,
+            "p90": 0.412906,
+            "p99": 0.740173,
+            "max": 0.832227
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 4,
+            "at_least_0_88": 0,
+            "histogram": [
+              3098,
+              253,
+              159,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.065505,
+            "p90": 0.213301,
+            "p99": 0.416076,
+            "max": 0.562529
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              2986,
+              352,
+              95,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.072205,
+            "p90": 0.220975,
+            "p99": 0.39574,
+            "max": 0.488155
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 7,
+            "at_least_0_88": 0,
+            "histogram": [
+              2987,
+              349,
+              151,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.085681,
+            "p90": 0.235763,
+            "p99": 0.418597,
+            "max": 0.527035
+          }
+        }
+      }
+    },
+    "state_values": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 15,
+          "at_least_0_88": 0,
+          "histogram": [
+            12394,
+            1250,
+            380,
+            15,
+            0,
+            0,
+            0,
+            0
+          ],
+          "p50": 0.067084,
+          "p90": 0.217908,
+          "p99": 0.39177,
+          "max": 0.541709
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 13,
+            "at_least_0_88": 0,
+            "histogram": [
+              3097,
+              335,
+              153,
+              13,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.081116,
+            "p90": 0.266302,
+            "p99": 0.422146,
+            "max": 0.540035
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 1,
+            "at_least_0_88": 0,
+            "histogram": [
+              3166,
+              261,
+              86,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.051556,
+            "p90": 0.199008,
+            "p99": 0.381616,
+            "max": 0.541709
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3060,
+              321,
+              52,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.061608,
+            "p90": 0.2096,
+            "p99": 0.359844,
+            "max": 0.462306
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 1,
+            "at_least_0_88": 0,
+            "histogram": [
+              3071,
+              333,
+              89,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.073574,
+            "p90": 0.216966,
+            "p99": 0.388166,
+            "max": 0.509412
+          }
+        }
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 233,
+          "at_least_0_88": 0,
+          "histogram": [
+            11186,
+            2238,
+            382,
+            141,
+            87,
+            5,
+            0,
+            0
+          ],
+          "p50": 0.099121,
+          "p90": 0.268304,
+          "p99": 0.603834,
+          "max": 0.818949
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 231,
+            "at_least_0_88": 0,
+            "histogram": [
+              1876,
+              1336,
+              155,
+              139,
+              87,
+              5,
+              0,
+              0
+            ],
+            "p50": 0.196401,
+            "p90": 0.358583,
+            "p99": 0.721345,
+            "max": 0.818949
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 1,
+            "at_least_0_88": 0,
+            "histogram": [
+              3179,
+              248,
+              86,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.050383,
+            "p90": 0.196426,
+            "p99": 0.381616,
+            "max": 0.541709
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3060,
+              321,
+              52,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.061608,
+            "p90": 0.2096,
+            "p99": 0.359844,
+            "max": 0.462306
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 1,
+            "at_least_0_88": 0,
+            "histogram": [
+              3071,
+              333,
+              89,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.073574,
+            "p90": 0.216966,
+            "p99": 0.388166,
+            "max": 0.509412
+          }
+        }
+      }
+    },
+    "decision_question": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 14039,
+          "at_least_0_88": 14039,
+          "histogram": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14039
+          ],
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 3598,
+            "at_least_0_88": 3598,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3598
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 3514,
+            "at_least_0_88": 3514,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3514
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 3433,
+            "at_least_0_88": 3433,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3433
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 3494,
+            "at_least_0_88": 3494,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3494
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          }
+        }
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 14039,
+          "at_least_0_88": 14039,
+          "histogram": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14039
+          ],
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 3598,
+            "at_least_0_88": 3598,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3598
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 3514,
+            "at_least_0_88": 3514,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3514
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 3433,
+            "at_least_0_88": 3433,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3433
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 3494,
+            "at_least_0_88": 3494,
+            "histogram": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              3494
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          }
+        }
+      }
+    },
+    "user_question": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 0,
+          "at_least_0_50": 0,
+          "at_least_0_88": 0
+        },
+        "scenarios": {}
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 3598,
+          "at_least_0_50": 226,
+          "at_least_0_88": 225,
+          "histogram": [
+            3149,
+            209,
+            14,
+            1,
+            0,
+            0,
+            0,
+            225
+          ],
+          "p50": 0.020205,
+          "p90": 0.224335,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 226,
+            "at_least_0_88": 225,
+            "histogram": [
+              3149,
+              209,
+              14,
+              1,
+              0,
+              0,
+              0,
+              225
+            ],
+            "p50": 0.020205,
+            "p90": 0.224335,
+            "p99": 1.0,
+            "max": 1.0
+          }
+        }
+      }
+    },
+    "retrieved_documents": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 226,
+          "at_least_0_50": 214,
+          "at_least_0_88": 214,
+          "histogram": [
+            12,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            214
+          ],
+          "p50": 1.0,
+          "p90": 1.0,
+          "p99": 1.0,
+          "max": 1.0
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 226,
+            "at_least_0_50": 214,
+            "at_least_0_88": 214,
+            "histogram": [
+              12,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              214
+            ],
+            "p50": 1.0,
+            "p90": 1.0,
+            "p99": 1.0,
+            "max": 1.0
+          }
+        }
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 3598,
+          "at_least_0_50": 214,
+          "at_least_0_88": 18,
+          "histogram": [
+            3127,
+            215,
+            42,
+            92,
+            61,
+            43,
+            11,
+            7
+          ],
+          "p50": 0.077757,
+          "p90": 0.233962,
+          "p99": 0.844819,
+          "max": 1.0
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 214,
+            "at_least_0_88": 18,
+            "histogram": [
+              3127,
+              215,
+              42,
+              92,
+              61,
+              43,
+              11,
+              7
+            ],
+            "p50": 0.077757,
+            "p90": 0.233962,
+            "p99": 0.844819,
+            "max": 1.0
+          }
+        }
+      }
+    },
+    "semantic_fields": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 0,
+          "at_least_0_88": 0,
+          "histogram": [
+            12950,
+            866,
+            223,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "p50": 0.053936,
+          "p90": 0.183975,
+          "p99": 0.447852,
+          "max": 0.494726
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3361,
+              21,
+              216,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.048583,
+            "p90": 0.18014,
+            "p99": 0.488597,
+            "max": 0.494726
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3267,
+              246,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.046549,
+            "p90": 0.179539,
+            "p99": 0.285847,
+            "max": 0.371983
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3152,
+              275,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.055363,
+            "p90": 0.188716,
+            "p99": 0.282124,
+            "max": 0.412311
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3170,
+              324,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.068073,
+            "p90": 0.193055,
+            "p99": 0.294637,
+            "max": 0.338402
+          }
+        }
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 14039,
+          "at_least_0_50": 232,
+          "at_least_0_88": 15,
+          "histogram": [
+            12834,
+            928,
+            45,
+            67,
+            110,
+            40,
+            15,
+            0
+          ],
+          "p50": 0.057609,
+          "p90": 0.189143,
+          "p99": 0.672299,
+          "max": 0.926322
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 232,
+            "at_least_0_88": 15,
+            "histogram": [
+              3233,
+              95,
+              38,
+              67,
+              110,
+              40,
+              15,
+              0
+            ],
+            "p50": 0.061682,
+            "p90": 0.20192,
+            "p99": 0.836505,
+            "max": 0.926322
+          },
+          "agent_routing": {
+            "eligible_pairs": 3514,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3279,
+              234,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.045811,
+            "p90": 0.178147,
+            "p99": 0.271655,
+            "max": 0.371983
+          },
+          "incident_priority": {
+            "eligible_pairs": 3433,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3152,
+              275,
+              6,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.055363,
+            "p90": 0.188716,
+            "p99": 0.282124,
+            "max": 0.412311
+          },
+          "tool_gate": {
+            "eligible_pairs": 3494,
+            "at_least_0_50": 0,
+            "at_least_0_88": 0,
+            "histogram": [
+              3170,
+              324,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.068073,
+            "p90": 0.193055,
+            "p99": 0.294637,
+            "max": 0.338402
+          }
+        }
+      }
+    },
+    "workflow_text": {
+      "0.1.0": {
+        "all": {
+          "eligible_pairs": 0,
+          "at_least_0_50": 0,
+          "at_least_0_88": 0
+        },
+        "scenarios": {}
+      },
+      "0.2.0": {
+        "all": {
+          "eligible_pairs": 3598,
+          "at_least_0_50": 419,
+          "at_least_0_88": 0,
+          "histogram": [
+            7,
+            2077,
+            1095,
+            360,
+            59,
+            0,
+            0,
+            0
+          ],
+          "p50": 0.313821,
+          "p90": 0.509199,
+          "p99": 0.670514,
+          "max": 0.781646
+        },
+        "scenarios": {
+          "adaptive_rag": {
+            "eligible_pairs": 3598,
+            "at_least_0_50": 419,
+            "at_least_0_88": 0,
+            "histogram": [
+              7,
+              2077,
+              1095,
+              360,
+              59,
+              0,
+              0,
+              0
+            ],
+            "p50": 0.313821,
+            "p90": 0.509199,
+            "p99": 0.670514,
+            "max": 0.781646
+          }
+        }
+      }
+    }
+  },
+  "prioritized_pairs": [
+    {
+      "left": "adaptive_rag-026-en-US",
+      "right": "adaptive_rag-066-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.723072,
+        "state_values": 0.691418,
+        "decision_question": 1.0,
+        "user_question": 0.030744,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.818681,
+        "workflow_text": 0.472035
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-945eff6e166d",
+        "adaptive_rag-7c07a90b5bf2"
+      ]
+    },
+    {
+      "left": "adaptive_rag-002-en-US",
+      "right": "adaptive_rag-062-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.718832,
+        "state_values": 0.684384,
+        "decision_question": 1.0,
+        "user_question": 0.0,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.761307,
+        "workflow_text": 0.518874
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-3e7b55ea9b04"
+      ]
+    },
+    {
+      "left": "adaptive_rag-026-pt-BR",
+      "right": "adaptive_rag-066-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.714119,
+        "state_values": 0.679207,
+        "decision_question": 1.0,
+        "user_question": 0.021543,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.786988,
+        "workflow_text": 0.486273
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-945eff6e166d",
+        "adaptive_rag-7c07a90b5bf2"
+      ]
+    },
+    {
+      "left": "adaptive_rag-002-pt-BR",
+      "right": "adaptive_rag-062-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.704314,
+        "state_values": 0.671091,
+        "decision_question": 1.0,
+        "user_question": 0.0,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.752659,
+        "workflow_text": 0.486106
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-3e7b55ea9b04"
+      ]
+    },
+    {
+      "left": "adaptive_rag-008-pt-BR",
+      "right": "adaptive_rag-068-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.64251,
+        "state_values": 0.595824,
+        "decision_question": 1.0,
+        "user_question": 0.011961,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.672188,
+        "workflow_text": 0.478502
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-945eff6e166d",
+        "adaptive_rag-193068d9f8c4"
+      ]
+    },
+    {
+      "left": "adaptive_rag-029-en-US",
+      "right": "adaptive_rag-069-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.640687,
+        "state_values": 0.587843,
+        "decision_question": 1.0,
+        "user_question": 0.0,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.604865,
+        "workflow_text": 0.535973
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-ecea993cefd1"
+      ]
+    },
+    {
+      "left": "adaptive_rag-008-en-US",
+      "right": "adaptive_rag-068-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.636916,
+        "state_values": 0.581948,
+        "decision_question": 1.0,
+        "user_question": 0.015583,
+        "retrieved_documents": 1.0,
+        "semantic_fields": 0.663781,
+        "workflow_text": 0.471602
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-945eff6e166d",
+        "adaptive_rag-193068d9f8c4"
+      ]
+    },
+    {
+      "left": "adaptive_rag-002-en-US",
+      "right": "adaptive_rag-022-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.798031,
+        "state_values": 0.786467,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.895784,
+        "semantic_fields": 0.926322,
+        "workflow_text": 0.523067
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-8e0d6a8cf6cb"
+      ]
+    },
+    {
+      "left": "adaptive_rag-031-en-US",
+      "right": "adaptive_rag-071-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.77071,
+        "state_values": 0.775792,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.855054,
+        "semantic_fields": 0.907114,
+        "workflow_text": 0.481948
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-e024c2477ae7"
+      ]
+    },
+    {
+      "left": "adaptive_rag-011-en-US",
+      "right": "adaptive_rag-031-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.79377,
+        "state_values": 0.795553,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.850135,
+        "semantic_fields": 0.90623,
+        "workflow_text": 0.512118
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-010-pt-BR",
+      "right": "adaptive_rag-030-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.832227,
+        "state_values": 0.817319,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.894496,
+        "semantic_fields": 0.900138,
+        "workflow_text": 0.507629
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-500f1708e896"
+      ]
+    },
+    {
+      "left": "adaptive_rag-010-en-US",
+      "right": "adaptive_rag-030-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.832053,
+        "state_values": 0.815427,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.895873,
+        "semantic_fields": 0.898235,
+        "workflow_text": 0.481562
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-500f1708e896"
+      ]
+    },
+    {
+      "left": "adaptive_rag-022-en-US",
+      "right": "adaptive_rag-062-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.671865,
+        "state_values": 0.644937,
+        "decision_question": 1.0,
+        "user_question": 0.0,
+        "retrieved_documents": 0.895784,
+        "semantic_fields": 0.684369,
+        "workflow_text": 0.467491
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-8e0d6a8cf6cb",
+        "adaptive_rag-3e7b55ea9b04"
+      ]
+    },
+    {
+      "left": "adaptive_rag-030-pt-BR",
+      "right": "adaptive_rag-070-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.824568,
+        "state_values": 0.818949,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.88931,
+        "semantic_fields": 0.895396,
+        "workflow_text": 0.538789
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-500f1708e896",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-030-en-US",
+      "right": "adaptive_rag-070-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.820718,
+        "state_values": 0.815367,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.891016,
+        "semantic_fields": 0.893462,
+        "workflow_text": 0.497716
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-500f1708e896",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-002-pt-BR",
+      "right": "adaptive_rag-022-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.77432,
+        "state_values": 0.774168,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.879303,
+        "semantic_fields": 0.89163,
+        "workflow_text": 0.512324
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-8e0d6a8cf6cb"
+      ]
+    },
+    {
+      "left": "adaptive_rag-050-pt-BR",
+      "right": "adaptive_rag-070-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.779774,
+        "state_values": 0.783571,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.883675,
+        "semantic_fields": 0.889099,
+        "workflow_text": 0.460333
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-1b525877cf9f",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-010-pt-BR",
+      "right": "adaptive_rag-050-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.782894,
+        "state_values": 0.777884,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.882509,
+        "semantic_fields": 0.887696,
+        "workflow_text": 0.433998
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-1b525877cf9f"
+      ]
+    },
+    {
+      "left": "adaptive_rag-018-en-US",
+      "right": "adaptive_rag-058-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.744515,
+        "state_values": 0.727054,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.88657,
+        "semantic_fields": 0.871412,
+        "workflow_text": 0.39969
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-57c3fccdc8f5",
+        "adaptive_rag-d2e6406288ca"
+      ]
+    },
+    {
+      "left": "adaptive_rag-050-en-US",
+      "right": "adaptive_rag-070-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.783547,
+        "state_values": 0.779567,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.882489,
+        "semantic_fields": 0.886431,
+        "workflow_text": 0.434386
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-1b525877cf9f",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-019-pt-BR",
+      "right": "adaptive_rag-059-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.823883,
+        "state_values": 0.815875,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.873967,
+        "semantic_fields": 0.884976,
+        "workflow_text": 0.517182
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-dbea65546e48"
+      ]
+    },
+    {
+      "left": "adaptive_rag-031-pt-BR",
+      "right": "adaptive_rag-071-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.762874,
+        "state_values": 0.772595,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.847358,
+        "semantic_fields": 0.884955,
+        "workflow_text": 0.537162
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-e024c2477ae7"
+      ]
+    },
+    {
+      "left": "adaptive_rag-010-en-US",
+      "right": "adaptive_rag-050-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.789882,
+        "state_values": 0.774624,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.880971,
+        "semantic_fields": 0.884659,
+        "workflow_text": 0.426467
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-1b525877cf9f"
+      ]
+    },
+    {
+      "left": "adaptive_rag-011-pt-BR",
+      "right": "adaptive_rag-031-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.777415,
+        "state_values": 0.778944,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.84054,
+        "semantic_fields": 0.883136,
+        "workflow_text": 0.544135
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-e024c2477ae7",
+        "adaptive_rag-5b4a44171f19"
+      ]
+    },
+    {
+      "left": "adaptive_rag-006-en-US",
+      "right": "adaptive_rag-046-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.795963,
+        "state_values": 0.779697,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.87967,
+        "semantic_fields": 0.862808,
+        "workflow_text": 0.609264
+      },
+      "disjoint_candidate_labels": false,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-2461917af8cb",
+        "adaptive_rag-1b525877cf9f"
+      ]
+    },
+    {
+      "left": "adaptive_rag-022-pt-BR",
+      "right": "adaptive_rag-062-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.645636,
+        "state_values": 0.633708,
+        "decision_question": 1.0,
+        "user_question": 0.0,
+        "retrieved_documents": 0.879303,
+        "semantic_fields": 0.675817,
+        "workflow_text": 0.467449
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-8e0d6a8cf6cb",
+        "adaptive_rag-3e7b55ea9b04"
+      ]
+    },
+    {
+      "left": "adaptive_rag-019-pt-BR",
+      "right": "adaptive_rag-039-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.793054,
+        "state_values": 0.7799,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.866866,
+        "semantic_fields": 0.876917,
+        "workflow_text": 0.477059
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-57c3fccdc8f5"
+      ]
+    },
+    {
+      "left": "adaptive_rag-001-en-US",
+      "right": "adaptive_rag-041-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.747028,
+        "state_values": 0.717028,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.75791,
+        "semantic_fields": 0.876624,
+        "workflow_text": 0.539429
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-e024c2477ae7"
+      ]
+    },
+    {
+      "left": "adaptive_rag-018-pt-BR",
+      "right": "adaptive_rag-058-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.731053,
+        "state_values": 0.713822,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.873693,
+        "semantic_fields": 0.867105,
+        "workflow_text": 0.379466
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "held-out",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-57c3fccdc8f5",
+        "adaptive_rag-d2e6406288ca"
+      ]
+    },
+    {
+      "left": "adaptive_rag-006-pt-BR",
+      "right": "adaptive_rag-046-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.79762,
+        "state_values": 0.781119,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.866916,
+        "semantic_fields": 0.861521,
+        "workflow_text": 0.584609
+      },
+      "disjoint_candidate_labels": false,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-2461917af8cb",
+        "adaptive_rag-1b525877cf9f"
+      ]
+    },
+    {
+      "left": "adaptive_rag-019-en-US",
+      "right": "adaptive_rag-059-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.78855,
+        "state_values": 0.78585,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.853024,
+        "semantic_fields": 0.860486,
+        "workflow_text": 0.488555
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-dbea65546e48"
+      ]
+    },
+    {
+      "left": "adaptive_rag-035-pt-BR",
+      "right": "adaptive_rag-075-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.740818,
+        "state_values": 0.725437,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.854596,
+        "semantic_fields": 0.8587,
+        "workflow_text": 0.419575
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-d2e6406288ca",
+        "adaptive_rag-2461917af8cb"
+      ]
+    },
+    {
+      "left": "adaptive_rag-019-en-US",
+      "right": "adaptive_rag-039-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.76991,
+        "state_values": 0.750617,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.85637,
+        "semantic_fields": 0.858648,
+        "workflow_text": 0.499505
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-57c3fccdc8f5"
+      ]
+    },
+    {
+      "left": "adaptive_rag-043-en-US",
+      "right": "adaptive_rag-063-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.692332,
+        "state_values": 0.668928,
+        "decision_question": 1.0,
+        "user_question": 0.055462,
+        "retrieved_documents": 0.856425,
+        "semantic_fields": 0.767961,
+        "workflow_text": 0.410005
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-8e0d6a8cf6cb",
+        "adaptive_rag-303a354b59b5"
+      ]
+    },
+    {
+      "left": "adaptive_rag-015-pt-BR",
+      "right": "adaptive_rag-035-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.742553,
+        "state_values": 0.721327,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.84982,
+        "semantic_fields": 0.853801,
+        "workflow_text": 0.409398
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-2461917af8cb",
+        "adaptive_rag-d2e6406288ca"
+      ]
+    },
+    {
+      "left": "adaptive_rag-043-pt-BR",
+      "right": "adaptive_rag-063-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.705518,
+        "state_values": 0.694218,
+        "decision_question": 1.0,
+        "user_question": 0.062289,
+        "retrieved_documents": 0.852162,
+        "semantic_fields": 0.786838,
+        "workflow_text": 0.435766
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-8e0d6a8cf6cb",
+        "adaptive_rag-303a354b59b5"
+      ]
+    },
+    {
+      "left": "adaptive_rag-038-en-US",
+      "right": "adaptive_rag-058-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.755881,
+        "state_values": 0.751112,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.834637,
+        "semantic_fields": 0.851793,
+        "workflow_text": 0.578551
+      },
+      "disjoint_candidate_labels": false,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-945eff6e166d",
+        "adaptive_rag-d2e6406288ca"
+      ]
+    },
+    {
+      "left": "adaptive_rag-031-en-US",
+      "right": "adaptive_rag-051-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.747755,
+        "state_values": 0.728032,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.831236,
+        "semantic_fields": 0.850744,
+        "workflow_text": 0.400884
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "development"
+      ],
+      "families": [
+        "adaptive_rag-5b4a44171f19",
+        "adaptive_rag-1b525877cf9f"
+      ]
+    },
+    {
+      "left": "adaptive_rag-015-pt-BR",
+      "right": "adaptive_rag-055-pt-BR",
+      "scenario": "adaptive_rag",
+      "language": "pt-BR",
+      "scores": {
+        "serialized_state": 0.741008,
+        "state_values": 0.739929,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.846963,
+        "semantic_fields": 0.850379,
+        "workflow_text": 0.402372
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "calibration",
+        "held-out"
+      ],
+      "families": [
+        "adaptive_rag-2461917af8cb",
+        "adaptive_rag-dbea65546e48"
+      ]
+    },
+    {
+      "left": "adaptive_rag-035-en-US",
+      "right": "adaptive_rag-075-en-US",
+      "scenario": "adaptive_rag",
+      "language": "en-US",
+      "scores": {
+        "serialized_state": 0.723423,
+        "state_values": 0.7053,
+        "decision_question": 1.0,
+        "user_question": 1.0,
+        "retrieved_documents": 0.846217,
+        "semantic_fields": 0.849646,
+        "workflow_text": 0.382249
+      },
+      "disjoint_candidate_labels": true,
+      "partitions": [
+        "development",
+        "calibration"
+      ],
+      "families": [
+        "adaptive_rag-d2e6406288ca",
+        "adaptive_rag-2461917af8cb"
+      ]
+    }
+  ],
+  "open_historical_issue_ids": [
+    "pair-18c0a1d3f2a14067",
+    "pair-8e2869bf35d7691e",
+    "pair-9f31c774e9b1130b",
+    "pair-eaf073ab3082cb8d"
+  ]
+}

@@ -1,0 +1,7 @@
+# Preserve the bytes of published evidence and files covered by source digests.
+experiments/article/*.py -text
+experiments/results/** -text
+datasets/** -text
+docs/experiments/article-minimum-01/** -text
+docs/evaluation-protocol.md -text
+experiments/phase3/** -text

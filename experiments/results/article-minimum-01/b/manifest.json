@@ -1,0 +1,238 @@
+{
+  "experiment": "b",
+  "profile": "minimum",
+  "repeats": 1,
+  "started_utc": "2026-12-23T13:09:50.012437+00:00",
+  "suite_sha256": "6b593376b448493a9e5dbd37600689db25db2102711a64a9211d4310b3e68de3",
+  "planning_estimates": {
+    "decision": {
+      "calls": 96,
+      "input_proxy": 121635,
+      "output_allowance": 2240
+    }
+  },
+  "workers": 2,
+  "retries": 0,
+  "max_requests": 180,
+  "max_tokens": 300000,
+  "threshold": 0.75,
+  "status": "complete",
+  "providers": {
+    "decision": {
+      "deployment": "Decision-1.1",
+      "pricing": null,
+      "version": "1.1",
+      "expected_model": "microsoft-decision-1.1",
+      "reported_model": "microsoft-decision-1.1"
+    }
+  },
+  "validation": [
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "amber": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.00226302975083773,
+            "open": 0.9977369702491623
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "blue": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.9990106465093256,
+            "open": 0.000989353490674395
+          },
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 2222.6477920048637,
+      "input_tokens": 2112,
+      "output_tokens": 2,
+      "cost_usd": null,
+      "request_sha256": "b8949d5688c28d27a7eef7a91714b075c79d54ee1ae73233d645a0bd5d7cc647",
+      "width": 2
+    },
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "amber": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.00226302975083773,
+            "open": 0.9977369702491623
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "blue": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.9990106446241488,
+            "open": 0.0009893553758512656
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "coral": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.99934557101272,
+            "open": 0.00065442898728009
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "green": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.000346981904942964,
+            "open": 0.9996530180950571
+          },
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 264.0877499943599,
+      "input_tokens": 2172,
+      "output_tokens": 4,
+      "cost_usd": null,
+      "request_sha256": "bd675e8ad153e77d2eac2f62472b0e0da37755dd54f5803905a3766a41fdd65b",
+      "width": 4
+    },
+    {
+      "provider": "decision",
+      "deployment": "Decision-1.1",
+      "model": "microsoft-decision-1.1",
+      "http_calls": 1,
+      "error": null,
+      "answers": {
+        "amber": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.00226302975083773,
+            "open": 0.9977369702491623
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "blue": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.9990106446241488,
+            "open": 0.0009893553758512656
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "coral": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.99934557101272,
+            "open": 0.00065442898728009
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "green": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.000346981904942964,
+            "open": 0.9996530180950571
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "ivory": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.0002902067765945415,
+            "open": 0.9997097932234054
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "pink": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.9990015086395647,
+            "open": 0.0009984913604352745
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "red": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "closed",
+          "probabilities": {
+            "closed": 0.9988360909930237,
+            "open": 0.0011639090069761146
+          },
+          "score": null,
+          "ordinal_mode": null
+        },
+        "white": {
+          "status": "accepted",
+          "reason": "decision_available",
+          "label": "open",
+          "probabilities": {
+            "closed": 0.00043265209178947007,
+            "open": 0.9995673479082104
+          },
+          "score": null,
+          "ordinal_mode": null
+        }
+      },
+      "policy": null,
+      "latency_ms": 256.2672499916516,
+      "input_tokens": 2293,
+      "output_tokens": 8,
+      "cost_usd": null,
+      "request_sha256": "54aa7cfb7b33a487e33d7ec41916c462772bd2568591cb339c302b4b702e39de",
+      "width": 8
+    }
+  ],
+  "events_sha256": "f5eaef25369e384e6fb6eedae87c3f956048f77f69952365b8135f295d23d039",
+  "groups": 27,
+  "http_calls_including_validation": 96,
+  "known_tokens_including_validation": 94206,
+  "incomplete_usage_calls": 0
+}
