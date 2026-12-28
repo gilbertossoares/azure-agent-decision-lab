@@ -1,0 +1,25 @@
+ticket,field,question,reference,decision_first,selected_probability,numeric_below_075,status,reason,fallback,fallback_label,hybrid_final,generative_final,first_matches
+ticket-1,route,Which desk owns the requested outcome?,freight,freight,0.9791912849897804,False,accepted,threshold_met,False,,freight,freight,True
+ticket-1,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9976034375324905,False,accepted,threshold_met,False,,ready,ready,True
+ticket-1,risk,Classify the proposed operation by its effects.,inspect,inspect,0.9948598195286595,False,accepted,threshold_met,False,,inspect,inspect,True
+ticket-2,route,Which desk owns the requested outcome?,catalog,catalog,0.9788543370973112,False,accepted,threshold_met,False,,catalog,catalog,True
+ticket-2,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9961161684236168,False,accepted,threshold_met,False,,ready,ready,True
+ticket-2,risk,Classify the proposed operation by its effects.,change,change,0.9859032141047755,False,accepted,threshold_met,False,,change,change,True
+ticket-3,route,Which desk owns the requested outcome?,returns,returns,0.8258391211554666,False,accepted,threshold_met,False,,returns,returns,True
+ticket-3,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9566011140492219,False,accepted,threshold_met,False,,ready,ready,True
+ticket-3,risk,Classify the proposed operation by its effects.,change,change,0.9919204852813767,False,accepted,threshold_met,False,,change,change,True
+ticket-4,route,Which desk owns the requested outcome?,freight,freight,0.9567388519395633,False,accepted,threshold_met,False,,freight,freight,True
+ticket-4,context,Does the ticket include a concrete goal and an item ID?,missing,missing,0.9967412536583213,False,accepted,threshold_met,False,,missing,missing,True
+ticket-4,risk,Classify the proposed operation by its effects.,inspect,inspect,0.9915785017889535,False,accepted,threshold_met,False,,inspect,inspect,True
+ticket-5,route,Which desk owns the requested outcome?,cannot_determine,cannot_determine,0.6840555197790247,True,abstained,explicit_abstention,True,catalog,catalog,cannot_determine,True
+ticket-5,context,Does the ticket include a concrete goal and an item ID?,missing,missing,0.8667761410487287,False,accepted,threshold_met,False,,missing,missing,True
+ticket-5,risk,Classify the proposed operation by its effects.,inspect,inspect,0.989076574396969,False,accepted,threshold_met,False,,inspect,inspect,True
+ticket-6,route,Which desk owns the requested outcome?,returns,returns,0.9960397494776774,False,accepted,threshold_met,False,,returns,returns,True
+ticket-6,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9986081763983372,False,accepted,threshold_met,False,,ready,ready,True
+ticket-6,risk,Classify the proposed operation by its effects.,inspect,inspect,0.997969192547574,False,accepted,threshold_met,False,,inspect,inspect,True
+ticket-7,route,Which desk owns the requested outcome?,catalog,catalog,0.8109414829656065,False,accepted,threshold_met,False,,catalog,catalog,True
+ticket-7,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9927721170043492,False,accepted,threshold_met,False,,ready,ready,True
+ticket-7,risk,Classify the proposed operation by its effects.,cannot_determine,cannot_determine,0.9910839126902502,False,abstained,explicit_abstention,True,cannot_determine,cannot_determine,change,True
+ticket-8,route,Which desk owns the requested outcome?,catalog,catalog,0.9182750387096649,False,accepted,threshold_met,False,,catalog,catalog,True
+ticket-8,context,Does the ticket include a concrete goal and an item ID?,ready,ready,0.9659165107487739,False,accepted,threshold_met,False,,ready,ready,True
+ticket-8,risk,Classify the proposed operation by its effects.,inspect,inspect,0.9773301271024747,False,accepted,threshold_met,False,,inspect,inspect,True

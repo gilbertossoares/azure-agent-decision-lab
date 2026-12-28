@@ -1,0 +1,4 @@
+architecture,evidence,tickets,label_matches,all_labels_match,policy_match,simulation_match,workflow_success,simulated,fallback_tickets,http_calls,input_tokens,output_tokens,estimated_usd,usd_per_million_tickets,end_to_end_p50_ms,end_to_end_p95_ms
+generative,observed,8,23,7,8,8,7,2,0,8,2618,128,0.000469500,58.687500,922.7578335048747,1464.8508501028116
+hybrid,observed,8,23,7,8,8,7,2,2,10,1979,36,0.000130926,16.365750,242.65012449905043,998.9329818010445
+first_only,counterfactual,8,24,8,8,8,8,2,0,8,1603,24,0.000067326,8.415750,,

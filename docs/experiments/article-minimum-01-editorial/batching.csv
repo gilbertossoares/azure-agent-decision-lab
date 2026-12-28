@@ -1,0 +1,4 @@
+mode,input_by_call,input_tokens,output_tokens,matches
+parallel,2082|2082|2082|2082|2083|2082|2082|2082,16657,8,8
+grouped,2293,2293,8,8
+sequential,2082|2082|2082|2082|2083|2082|2082|2082,16657,8,8
